@@ -1,0 +1,18 @@
+{
+  "name": "capilano-theme",
+  "displayName": "Capilano",
+  "description": "a cozy dark green theme",
+  "version": "1.0.0",
+  "publisher": "mei",
+  "engines": { "vscode": "^1.70.0" },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Capilano",
+        "uiTheme": "vs-dark",
+        "path": "./themes/capilano-color-theme.json"
+      }
+    ]
+  }
+}
